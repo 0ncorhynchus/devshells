@@ -71,6 +71,7 @@
             pkgs.which
             pkgs.jq
             pkgs.python3
+            pkgs.gtkwave
           ];
 
           shellHook = ''
